@@ -1,0 +1,1 @@
+mount volume "smb://username:password@127.0.0.1/share"

